@@ -1,0 +1,40 @@
+body{
+            background-color: rgb(238, 239, 239);
+            font-family: Arial, Helvetica, sans-serif;
+            justify-content: center;
+            padding: 10px;
+            margin: 50;
+        }
+
+        .calculator{
+            background: yellow;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow:2px 2px 4px 4px;
+            text-align: center;
+            width: 500px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            color:black;
+        }
+
+         button {
+            padding: 10px 15px;
+            margin: 5px;
+            font-size: 16px;
+            /* border: none; */
+            border-radius: 8px;
+            background-color:red;
+            color: white;
+            cursor: pointer;
+        }
+
+          button:hover {
+            background-color:green;
+        }
+
+         #demo4 {
+            background-color:white;
+        }
