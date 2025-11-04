@@ -1,0 +1,1 @@
+Developed a responsive calculator web app using HTML, CSS, and JavaScript. Implemented core functions like addition, subtraction, multiplication, and division, with a clean UI and real-time display updates. Focused on creating a smooth and user-friendly interface.
